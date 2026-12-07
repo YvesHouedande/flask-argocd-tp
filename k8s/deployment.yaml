@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: flask
-          image: flask-demo:1.0
+          image: flask-demo:2.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
