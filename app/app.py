@@ -11,7 +11,7 @@ VERSION = os.getenv("APP_VERSION", "dev")
 @app.route("/")
 def index():
     return jsonify(
-        message="Bonjour depuis Flask !",
+        message="Bonjour depuis Flask v2 !",
         version=VERSION,
         pod=socket.gethostname(),
     )
